@@ -5,5 +5,5 @@
 | Amplifier | $? | RF amplifier |  |
 | Battery | $? | Power Source |  |
 | Pressure Sensor | $? | Measure atmospheric pressure |  |
-| GPS | $59.95 | Determines location and altitude | [https://www.sparkfun.com/products/8975](Sparkfun) |
+| GPS | $59.95 | Determines location and altitude | [Sparkfun](https://www.sparkfun.com/products/8975) |
 | Temperature Sensor | $? | Measure temperature |  |
