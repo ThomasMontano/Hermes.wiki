@@ -16,6 +16,7 @@
 1. The radio shall occupy less than 1 MHz of RF bandwidth
 2. The radio shall be capable of transmitting and receiving 16 Byte packets
 3. The radio shall be capable of transmitting and receiving 32 Byte packets
+4. The radio shall operate between 1240 and 1300 MHz
 
 ## Sensor Requirements
 1. The sensors shall operate over i2c
