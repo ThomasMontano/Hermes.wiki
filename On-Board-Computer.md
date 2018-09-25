@@ -1,1 +1,0 @@
-![](file:///home/thomas/Downloads/Udoo_pinout_diagram.pdf)
