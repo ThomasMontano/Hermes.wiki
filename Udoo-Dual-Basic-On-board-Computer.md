@@ -1,1 +1,1 @@
-![Alt Text](/Documentation/Udoo_pinout_diagram-page-001.jpg)
+![Alt Text](https://github.com/ThomasMontano/Hermes/blob/master/Documentation/Udoo_pinout_diagram-page-001.jpg)
