@@ -13,10 +13,12 @@
 5. The payload structure shall not exceed 25cm by 25cm by 23cm in size
 
 ## Communication Requirements
-1. The radio shall occupy less than 1 MHz of RF bandwidth
-2. The radio shall be capable of transmitting and receiving 16 Byte packets
-3. The radio shall be capable of transmitting and receiving 32 Byte packets
-4. The radio shall operate between 1240 and 1300 MHz
+1. The radio shall have separate channels for transmitting and receiving
+2. The radio shall occupy less than 1 MHz of RF bandwidth for receiving
+3. The radio shall occupy less than 1 MHz of RF bandwidth for transmitting
+4. The radio shall be capable of transmitting and receiving 16 Byte packets
+5. The radio shall be capable of transmitting and receiving 32 Byte packets
+6. The radio shall operate between 1240 and 1300 MHz
 
 ## Sensor Requirements
 1. The sensors shall operate over i2c
