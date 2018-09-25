@@ -1,0 +1,1 @@
+![Alt Text](/Documentation/Udoo_pinout_diagram-page-001.jpg)
