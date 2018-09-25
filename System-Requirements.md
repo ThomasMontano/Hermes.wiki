@@ -4,6 +4,7 @@
 4. The system shall use a Udoo Dual Basic as the onboard computer
 5. The system shall use a LimeSDR as the onboard radio
 6. The system shall use a 12 volt 3 cell LiPo battery
+7. The system shall be capable of operating over at least 100 kilometers line of sight
 
 ## Payload requirements
 1. The payload structure shall not exceed 500 grams
