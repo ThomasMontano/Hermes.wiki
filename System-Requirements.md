@@ -12,7 +12,7 @@
 2. The internal payload temperature shall not go below 0 degrees Celsius
 3. The payload shall have three layers of plexiglass to support mounting of components
 4. The payload shall have two layers of fluffy insulation
-5. The payload structure shall not exceed 25cm by 25cm by 25cm in size
+5. The payload shall not exceed 25cm by 25cm by 25cm in size
 
 ## Communication Requirements
 1. The radio shall have separate channels for transmitting and receiving
