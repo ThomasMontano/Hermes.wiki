@@ -5,7 +5,7 @@
 5. The system shall use a LimeSDR as the onboard radio
 6. The system shall use a 12 volt 3 cell LiPo battery
 7. The system shall be capable of operating over at least 100 kilometers line of sight
-8. The system shall be completed and finalized by November 9th
+8. The system shall be completed and finalized by November 9th, 2018
 
 ## Payload requirements
 1. The payload structure shall not exceed 500 grams
