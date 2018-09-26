@@ -2,7 +2,7 @@
 |-----------|-------|-------------|------|
 | Udoo Dual Basic | $99.00 | Onboard computer |  |
 | LimeSDR | $159.99 | Main transceiver |  |
-| Amplifier | $? | RF amplifier |  |
+| Amplifier | $36.49 | RF amplifier | [Hobby King](https://hobbyking.com/en_us/2-4ghz-2000mw-radio-signal-booster-set.html) |
 | Battery | $? | Power Source |  |
 | Pressure Sensor | $? | Measures atmospheric pressure |  |
 | GPS | $39.95 | Determines location and altitude | [Sparkfun](https://www.sparkfun.com/products/12751) |
