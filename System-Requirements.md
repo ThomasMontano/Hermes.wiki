@@ -28,4 +28,4 @@
 3. The sensors shall record battery voltage
 4. The sensors shall record internal temperature
 5. The sensors shall record external temperature
-6. The sensors shall record pressure
+6. The sensors shall record atmospheric pressure
