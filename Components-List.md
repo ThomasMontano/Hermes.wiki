@@ -4,6 +4,6 @@
 | LimeSDR | $159.99 | Main transceiver | [LimeSDR](https://www.crowdsupply.com/lime-micro/limesdr-mini) |
 | Amplifier | $? | RF amplifier |  |
 | Battery | $25.65 | Power Source | [Hobby King](https://hobbyking.com/en_us/turnigy-5000mah-3s-20c-lipo-pack-xt-90.html) |
-| Pressure Sensor | $6.95 | Measures atmospheric pressure | [Sparkfun](https://www.sparkfun.com/products/13763) |
+| Pressure Sensor | $14.95 | Measures atmospheric pressure | [Sparkfun](https://www.sparkfun.com/products/11084) |
 | GPS | $39.95 | Determines location and altitude | [Sparkfun](https://www.sparkfun.com/products/12751) |
 | Temperature Sensor | $4.95 | Measures temperature | [Sparkfun](https://www.sparkfun.com/products/13314) |
