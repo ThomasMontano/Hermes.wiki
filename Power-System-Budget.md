@@ -1,4 +1,4 @@
-### Total Power Consumption: 1539 Amps
+### Total Current Draw: 1539 Amps
 
 | Component | Amperage | Voltage|
 |-----------|----------|--------|
