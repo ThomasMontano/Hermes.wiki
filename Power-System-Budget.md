@@ -1,4 +1,4 @@
-### Total Power Budget:
+### Total Power Consumption: 1539 Amps
 
 | Component | Amperage | Voltage|
 |-----------|----------|--------|
