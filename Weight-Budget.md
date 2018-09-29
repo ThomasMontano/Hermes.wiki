@@ -5,6 +5,7 @@
 | Battery | 360 |
 | Enclosure | ~350 |
 | LimeSDR | 20 |
+| Amplifier | 36 |
 | Udoo | ~120 |
 | Lamp Rod | 50 |
 | Shackles | 20 |
