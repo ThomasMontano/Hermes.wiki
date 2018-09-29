@@ -1,3 +1,5 @@
+### Total Cost: ~$390
+
 | Component | Price | Description | Link |
 |-----------|-------|-------------|------|
 | Udoo Dual Basic | $99.00 | Onboard computer | [Udoo](https://shop.udoo.org/usa/catalog/product/view/id/2/s/udoo-dual-basic/category/3/?___from_store=eu&popup=no) |
