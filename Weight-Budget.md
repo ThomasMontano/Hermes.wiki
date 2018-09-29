@@ -1,4 +1,4 @@
-### Total Payload weight: 1280 g
+### Total Payload weight: 1291 g
 
 | Item | Weight in grams |
 |------|:-----------------:|
@@ -11,6 +11,6 @@
 | Shackles | 20 |
 | Plexiglass mount | 100 |
 | Sensors and Sensor Board | 100 |
-| Adhesives and glues | 100 |
+| Adhesives and glues | 75 |
 | Antenna | 50 |
 | USB Connector | 10 |
