@@ -18,4 +18,4 @@ FSPL = -140 dB
 
 ### Power Received:
 
-P<sub>r</sub> = P<sub>t</sub>G<sub>t</sub>G<sub>r</sub> / (4piR/lambda)<sup>2</sup>
+P<sub>r</sub> = P<sub>t</sub>G<sub>t</sub>G<sub>r</sub> / (4&#960;R/&#955;)<sup>2</sup>
