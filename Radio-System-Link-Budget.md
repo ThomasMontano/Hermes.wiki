@@ -20,6 +20,16 @@ FSPL = -140 dB
 
 P<sub>r</sub> = P<sub>t</sub>G<sub>t</sub>G<sub>r</sub> (&#955;/4&#960;R<sup>2</sup>)
 
-Received power = -77.04 dBm
+### Final Link Budget:
 
-SNR = 33.79
+Received_Power_Watts =
+       1.9761922420637e-11
+
+Received_Power_dBm =
+         -77.0417080994757
+
+Noise_Floor_dBm =
+         -122.329996588791
+
+Theoretical_SNR =
+          33.7931634517302
