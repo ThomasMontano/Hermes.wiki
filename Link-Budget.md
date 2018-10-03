@@ -18,7 +18,7 @@ FSPL = -140 dB
 
 ### Power Received:
 
-P<sub>r</sub> = P<sub>t</sub>G<sub>t</sub>G<sub>r</sub> (&#955;/4&#960;R<sup>2</sup>)
+P<sub>r</sub> = P<sub>t</sub>G<sub>t</sub>G<sub>r</sub> (&#955;/4&#960;R)<sup>2</sup>
 
 ### Final Link Budget:
 
