@@ -1,4 +1,4 @@
-### Total Cost: ~$390
+### Total Cost: ~$690
 
 | Component | Price | Description | Link |
 |-----------|-------|-------------|------|
