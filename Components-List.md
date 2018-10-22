@@ -7,6 +7,6 @@
 | Amplifier | $36.49 | RF amplifier | [Hobby King](https://hobbyking.com/en_us/2-4ghz-2000mw-radio-signal-booster-set.html) |
 | Battery | $25.65 | Power Source | [Hobby King](https://hobbyking.com/en_us/turnigy-5000mah-3s-20c-lipo-pack-xt-90.html) |
 | Pressure Sensor | $14.95 | Measures atmospheric pressure | [Sparkfun](https://www.sparkfun.com/products/11084) |
-| GPS | $39.95 | Determines location and altitude | [Sparkfun](https://www.sparkfun.com/products/12751) |
+| GPS | $33.95 | Determines location and altitude | [AirSpy](https://v3.airspy.us/product/upu-ublox-m8q3a-sma/) |
 | Temperature Sensor | $4.95 | Measures temperature | [Sparkfun](https://www.sparkfun.com/products/13314) |
 | LimeSDR | $299 |  Radio for the Ground Station | [Crowd Supply](https://www.crowdsupply.com/lime-micro/limesdr) |
