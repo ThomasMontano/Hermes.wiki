@@ -8,5 +8,6 @@
 | Battery | $25.65 | Power Source | [Hobby King](https://hobbyking.com/en_us/turnigy-5000mah-3s-20c-lipo-pack-xt-90.html) |
 | Pressure Sensor | $14.95 | Measures atmospheric pressure | [Sparkfun](https://www.sparkfun.com/products/11084) |
 | GPS | $33.95 | Determines location and altitude | [AirSpy](https://v3.airspy.us/product/upu-ublox-m8q3a-sma/) |
+| GPS Antenna | $11.95 | Receives GPS data | [Sparkfun]{https://www.sparkfun.com/products/177}
 | Temperature Sensor | $4.95 | Measures temperature | [Sparkfun](https://www.sparkfun.com/products/13314) |
 | LimeSDR | $299 |  Radio for the Ground Station | [Crowd Supply](https://www.crowdsupply.com/lime-micro/limesdr) |
