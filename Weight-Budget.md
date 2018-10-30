@@ -6,7 +6,7 @@
 | Enclosure | ~350 |
 | LimeSDR | 20 |
 | Amplifier | 36 |
-| Udoo | ~120 |
+| Udoo | 85 |
 | Lamp Rod | 50 |
 | Shackles | 20 |
 | Plexiglass mount | 100 |
