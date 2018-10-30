@@ -1,4 +1,4 @@
-### Total Payload weight: 1291 g
+### Total Payload weight: 1256 g
 
 | Item | Weight in grams |
 |------|:-----------------:|
